@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5efdf" />
+  <meta name="description" content="No thoughts. Just chaos. A stupidly fun party card game." />
+  <title>Drunk Pirate — No thoughts. Just chaos.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Drunk Pirate home"><span class="brand-mark">☠</span> DRUNK PIRATE<span class="registered">®</span></a>
+    <div class="top-tag"><span class="live-dot"></span> BRAINROT MODE</div>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero">
+      <div class="hero-sticker sticker-star" aria-hidden="true">✳</div>
+      <p class="eyebrow">THE PARTY GAME NOBODY ASKED FOR</p>
+      <h1>NO THOUGHTS.<br><span>JUST CHAOS.</span></h1>
+      <p class="hero-copy">Gather your questionable friends.<br>Tap a card. Ruin the group chat in real life.</p>
+      <div class="hero-doodle" aria-hidden="true">↘ WHAT COULD GO WRONG?</div>
+    </section>
+
+    <section class="game-area" aria-label="Party game">
+      <nav class="filters" aria-label="Filter cards by category">
+        <button class="filter active" data-category="ALL" aria-pressed="true">EVERYTHING</button>
+        <button class="filter" data-category="CHALLENGE" aria-pressed="false">CHALLENGE</button>
+        <button class="filter" data-category="QUESTION" aria-pressed="false">QUESTION</button>
+        <button class="filter" data-category="VOTE" aria-pressed="false">VOTE</button>
+        <button class="filter" data-category="BRAINROT" aria-pressed="false">BRAINROT</button>
+      </nav>
+
+      <div class="card-wrap">
+        <div class="card-shadow" aria-hidden="true"></div>
+        <article class="game-card" id="game-card" aria-live="polite">
+          <div class="card-topline">
+            <span class="card-number" id="card-number">CARD 001</span>
+            <span class="category-label" id="category-label">CHALLENGE</span>
+          </div>
+          <div class="meme-stage" id="meme-stage" aria-hidden="true">
+            <span class="meme-spark spark-one">✦</span>
+            <span class="meme-spark spark-two">✳</span>
+            <div class="meme-emoji" id="meme-emoji">🪵</div>
+            <div class="meme-caption" id="meme-caption">BRO HAS ONE JOB</div>
+            <span class="meme-stamp">CERTIFIED<br>YAPPER</span>
+          </div>
+          <div class="card-copy">
+            <p class="prompt" id="prompt">Do your best Tung Tung Tung Sahur impression.</p>
+            <p class="subtitle" id="subtitle">Make it convincing. The neighbours should worry.</p>
+          </div>
+          <div class="card-bottom"><span>DRUNK PIRATE™</span><span id="pool-count">32 CARDS IN THE DECK</span></div>
+        </article>
+      </div>
+
+      <div class="controls">
+        <button class="next-button" id="next-button"><span>GIMME ANOTHER</span><span class="button-arrow">→</span></button>
+        <button class="skip-button" id="skip-button">SKIP THIS NONSENSE ↗</button>
+      </div>
+      <p class="tiny-note">NO SIGN-UP. NO PLAYER NAMES. NO BRAIN CELLS REQUIRED.</p>
+    </section>
+
+    <footer class="footer"><span>MADE FOR QUESTIONABLE DECISIONS.</span><span>DRINK WATER. BE NICE. PASS ANY CARD.</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
